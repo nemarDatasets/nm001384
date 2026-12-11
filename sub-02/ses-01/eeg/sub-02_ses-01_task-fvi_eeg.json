@@ -1,0 +1,19 @@
+{
+  "TaskName": "fvi",
+  "TaskDescription": "Figure visual imagery (imagining geometric circle, square, or pentagram visual stimuli across 4-second imagery epochs)",
+  "Manufacturer": "Neuracle",
+  "ManufacturersModelName": "NeuSenW32",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "CPz",
+  "EEGGround": "Fpz",
+  "EEGPlacementScheme": "10-10",
+  "RecordingType": "continuous",
+  "RecordingDuration": 2621.0,
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "TriggerChannelCount": 1
+}

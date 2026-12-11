@@ -1,0 +1,27 @@
+{
+  "onset": {
+    "Description": "Onset of 4-second visual imagery epoch relative to start of recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of visual imagery epoch",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Imagined visual stimulus category in task-fvi",
+    "Levels": {
+      "circle": "Visual imagery of circle geometric figure",
+      "square": "Visual imagery of square geometric figure",
+      "pentagram": "Visual imagery of pentagram geometric figure"
+    }
+  },
+  "value": {
+    "Description": "Numeric stimulus class code recorded in upstream events.tsv"
+  },
+  "sample": {
+    "Description": "Sample latency index at 1,000 Hz recorded in upstream events.tsv"
+  },
+  "trial_number": {
+    "Description": "One-based trial index within the recording run"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "TaskName": "ovi",
+  "TaskDescription": "Object visual imagery (imagining everyday cup, chair, watch, or scissors visual stimuli across 4-second imagery epochs)",
+  "Manufacturer": "Neuracle",
+  "ManufacturersModelName": "NeuSenW32",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "CPz",
+  "EEGGround": "Fpz",
+  "EEGPlacementScheme": "10-10",
+  "RecordingType": "continuous",
+  "RecordingDuration": 3884.0,
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "TriggerChannelCount": 1
+}

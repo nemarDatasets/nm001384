@@ -1,0 +1,23 @@
+{
+  "gender": {
+    "Description": "Sex of the participant",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "age": {
+    "Description": "Age of the participant in years",
+    "Units": "years"
+  },
+  "group": {
+    "Description": "Participants' proficiency in BCI experiments",
+    "Levels": {
+      "experienced": "Participants are very familiar with BCI experiments",
+      "inexperienced": "Participants had no prior exposure to BCI experiments."
+    },
+    "VVIQ score": {
+      "Description": "The Vividness of Visual Imagery Questionnaire questionnaire scores for each participant"
+    }
+  }
+}

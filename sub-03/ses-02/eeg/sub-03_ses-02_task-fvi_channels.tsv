@@ -1,0 +1,34 @@
+name	type	units	sampling_frequency	description	status
+Fpz	EEG	uV	1000	Scalp EEG channel (Fpz, Neuracle NeuSenW32 10-10 cap)	good
+Fp1	EEG	uV	1000	Scalp EEG channel (Fp1, Neuracle NeuSenW32 10-10 cap)	good
+Fp2	EEG	uV	1000	Scalp EEG channel (Fp2, Neuracle NeuSenW32 10-10 cap)	good
+Fz	EEG	uV	1000	Scalp EEG channel (Fz, Neuracle NeuSenW32 10-10 cap)	good
+F3	EEG	uV	1000	Scalp EEG channel (F3, Neuracle NeuSenW32 10-10 cap)	good
+F4	EEG	uV	1000	Scalp EEG channel (F4, Neuracle NeuSenW32 10-10 cap)	good
+F7	EEG	uV	1000	Scalp EEG channel (F7, Neuracle NeuSenW32 10-10 cap)	good
+F8	EEG	uV	1000	Scalp EEG channel (F8, Neuracle NeuSenW32 10-10 cap)	good
+FCz	EEG	uV	1000	Scalp EEG channel (FCz, Neuracle NeuSenW32 10-10 cap)	good
+FC3	EEG	uV	1000	Scalp EEG channel (FC3, Neuracle NeuSenW32 10-10 cap)	good
+FC4	EEG	uV	1000	Scalp EEG channel (FC4, Neuracle NeuSenW32 10-10 cap)	good
+FT7	EEG	uV	1000	Scalp EEG channel (FT7, Neuracle NeuSenW32 10-10 cap)	good
+FT8	EEG	uV	1000	Scalp EEG channel (FT8, Neuracle NeuSenW32 10-10 cap)	good
+Cz	EEG	uV	1000	Scalp EEG channel (Cz, Neuracle NeuSenW32 10-10 cap)	good
+C3	EEG	uV	1000	Scalp EEG channel (C3, Neuracle NeuSenW32 10-10 cap)	good
+C4	EEG	uV	1000	Scalp EEG channel (C4, Neuracle NeuSenW32 10-10 cap)	good
+T7	EEG	uV	1000	Scalp EEG channel (T7, Neuracle NeuSenW32 10-10 cap)	good
+T8	EEG	uV	1000	Scalp EEG channel (T8, Neuracle NeuSenW32 10-10 cap)	good
+CP3	EEG	uV	1000	Scalp EEG channel (CP3, Neuracle NeuSenW32 10-10 cap)	good
+CP4	EEG	uV	1000	Scalp EEG channel (CP4, Neuracle NeuSenW32 10-10 cap)	good
+TP7	EEG	uV	1000	Scalp EEG channel (TP7, Neuracle NeuSenW32 10-10 cap)	good
+TP8	EEG	uV	1000	Scalp EEG channel (TP8, Neuracle NeuSenW32 10-10 cap)	good
+Pz	EEG	uV	1000	Scalp EEG channel (Pz, Neuracle NeuSenW32 10-10 cap)	good
+P3	EEG	uV	1000	Scalp EEG channel (P3, Neuracle NeuSenW32 10-10 cap)	good
+P4	EEG	uV	1000	Scalp EEG channel (P4, Neuracle NeuSenW32 10-10 cap)	good
+P7	EEG	uV	1000	Scalp EEG channel (P7, Neuracle NeuSenW32 10-10 cap)	good
+P8	EEG	uV	1000	Scalp EEG channel (P8, Neuracle NeuSenW32 10-10 cap)	good
+PO3	EEG	uV	1000	Scalp EEG channel (PO3, Neuracle NeuSenW32 10-10 cap)	good
+PO4	EEG	uV	1000	Scalp EEG channel (PO4, Neuracle NeuSenW32 10-10 cap)	good
+Oz	EEG	uV	1000	Scalp EEG channel (Oz, Neuracle NeuSenW32 10-10 cap)	good
+O1	EEG	uV	1000	Scalp EEG channel (O1, Neuracle NeuSenW32 10-10 cap)	good
+O2	EEG	uV	1000	Scalp EEG channel (O2, Neuracle NeuSenW32 10-10 cap)	good
+Status	TRIG	n/a	1000	Digital trigger / status channel	good
