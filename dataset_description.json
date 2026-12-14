@@ -22,5 +22,6 @@
     "This study was approved by the Medical Ethics Committee of Kunming University of Science and Technology (approval number: KMUST-MEC-2023-029) and conducted in strict accordance with the Declaration of Helsinki."
   ],
   "HowToAcknowledge": "Please cite Gao, J., & Zhao, L. (2025). An EEG Dataset for Visual Imagery-Based Brain-Computer Interface. Scientific Data (https://doi.org/10.1038/s41597-025-06512-5) and the Figshare Version 4 dataset release (https://doi.org/10.6084/m9.figshare.30227503.v4).",
-  "Version": "1.0.0"
+  "Version": "1.0.0",
+  "DatasetDOI": "10.82901/nemar.nm001384"
 }
