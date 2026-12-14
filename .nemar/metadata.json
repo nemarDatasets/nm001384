@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Dataset for Visual Imagery",
-  "description": "A BIDS-formatted raw EEG dataset of 125 continuous recordings (about 98 hours) from 22 healthy adults performing visual imagery tasks. Participants imagined animals, geometric figures, and everyday objects, with up to two sessions each. The recordings were made at 1,000 Hz with a 33-channel system and are intended for visual imagery-based brain-computer interface research. The dataset includes trial event tables, electrode coordinates, and a QC summary.",
-  "methods_description": "EEG was recorded at 1,000 Hz with a 33-channel Neuracle NeuSenW32 system (32 scalp channels in the 10-10 layout plus a trigger channel). Each participant completed up to two sessions at least 48 hours apart. Each session had three task runs: animal, figure, and object visual imagery. BDF headers were de-identified, and the data were converted to BIDS 1.9.0.",
+  "description": "This dataset contains 125 continuous 1,000 Hz, 33-channel EEG recordings (about 98 hours) from 22 healthy adults performing visual imagery tasks. The tasks cover three semantic categories: animals, geometric figures, and everyday objects, with 16,680 imagery trial events in total. Each participant completed up to two sessions at least 48 hours apart. The data support research on visual imagery-based brain-computer interfaces.",
+  "methods_description": "EEG was recorded at 1,000 Hz with a Neuracle NeuSenW32 system using 32 scalp channels in the 10-10 layout plus a status trigger channel. Each participant completed up to two sessions at least 48 hours apart, and each session had three task runs (animal, figure, object visual imagery). BDF headers were de-identified, and the study had ethics approval from the Medical Ethics Committee of Kunming University of Science and Technology.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "mental imagery"
+      "term": "Imagination",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
     },
     {
       "term": "semantic categories"
@@ -69,7 +71,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "30d3d7a48c6a640601dcce68a3dd5c0cc9fd4ab8c05a03671919e5a8a09e5114"
+  "source_hash": "ad24d934dac66f700d639115e3eacb4cdba27cf3f756fbf345b650307c2d8322"
 }
